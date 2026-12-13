@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #101522;
+  color: #f3f5fa;
+  font-family: 'DM Sans', sans-serif;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.app {
+  width: min(100% - 40px, 850px);
+  margin: 0 auto;
+  padding: 75px 0 40px;
+}
+
+.header {
+  margin-bottom: 48px;
+}
+
+.header-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #9daac0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.header-dot {
+  width: 8px;
+  height: 8px;
+  background: #8b9cff;
+  border-radius: 50%;
+}
+
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(36px, 7vw, 56px);
+  letter-spacing: -2px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #8995aa;
+  font-size: 16px;
+}
+
+.content {
+  background: #191f2e;
+  border: 1px solid #293247;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.clock-form {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  margin-bottom: 38px;
+}
+
+.form-group {
+  flex: 1;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  color: #aab4c7;
+  margin-bottom: 10px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #354057;
+  border-radius: 9px;
+  background: #222b3d;
+  color: #f3f5fa;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #8b9cff;
+}
+
+.form-group input::placeholder {
+  color: #8492aa;
+}
+
+.clock-form button {
+  height: 48px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 9px;
+  background: #899aff;
+  color: #11182a;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.clock-form button:hover:not(:disabled) {
+  background: #a6b2ff;
+}
+
+.clock-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.clock-form button span {
+  font-size: 19px;
+  margin-right: 5px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.clock-count {
+  color: #8d9bb4;
+  font-size: 13px;
+}
+
+.clock-list {
+  display: grid;
+  gap: 12px;
+}
+
+.clock-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 21px;
+  background: #222b3d;
+  border: 1px solid #303b52;
+  border-radius: 12px;
+  transition: border-color 0.2s;
+}
+
+.clock-card:hover {
+  border-color: #6476ba;
+}
+
+.city-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.timezone {
+  color: #8492aa;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.clock-date {
+  color: #a8b2c5;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.clock-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.clock-time {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(22px, 4vw, 30px);
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.remove-button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #45516a;
+  border-radius: 7px;
+  background: transparent;
+  color: #a9b5ca;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.remove-button:hover {
+  background: #e45c6b;
+  border-color: #e45c6b;
+  color: white;
+}
+
+.empty-state {
+  padding: 45px 15px;
+  text-align: center;
+  border: 1px dashed #46516a;
+  border-radius: 12px;
+}
+
+.empty-state span {
+  display: block;
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.empty-state p {
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+.empty-state small {
+  color: #8d9bb4;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #78859b;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding-top: 40px;
+  }
+
+  .content {
+    padding: 18px;
+  }
+
+  .clock-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .clock-form button {
+    width: 100%;
+  }
+
+  .clock-card {
+    padding: 15px;
+  }
+
+  .clock-right {
+    gap: 8px;
+  }
+}
